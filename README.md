@@ -6,7 +6,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Documentation](https://img.shields.io/badge/Documentation-CAZyBERT%20tutorial-blue)](https://jeffe107.github.io/CAZyBERT/)
-[![Open in molab](https://molab.marimo.io/molab-shield.svg)](https://molab.marimo.io/notebooks/nb_2RsaEmFXPHf9wLQVdSu95z)
+[![Open in molab](https://molab.marimo.io/molab-shield.svg)](https://molab.marimo.io/notebooks/nb_2RsaEmFXPHf9wLQVdSu95z/app)
 
 CAZyBERT is a fine-tuned version of [ProteinBERT](https://github.com/nadavbra/protein_bert) trained to classify protein sequences into 30 carbohydrate-active enzyme (CAZy) families involved in lignocellulose degradation, plus a `non-cazy` class. This repository contains the complete project material: the step-by-step documentation to reproduce the methodology, the datasets and result files used for evaluation and figure generation, the fine-tuned model weights, and the marimo application used to classify new sequences.
 
