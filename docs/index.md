@@ -14,7 +14,7 @@ hide:
 
     ---
 
-    **Welcome to CAZyBERT!**
+    **Welcome!**
 
     This tutorial walks through the CAZyBERT workflow, from building the CAZy dataset to fine-tuning ProteinBERT, benchmarking CAZyBERT, and predicting CAZyme families in metagenome-assembled genomes (MAGs).
 
