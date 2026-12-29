@@ -1,0 +1,32 @@
+[ai]
+allow_provider_config = false
+max_tokens = 65536
+
+[ai.models]
+autocomplete_model = 'wandb/google/gemma-4-26B-A4B-it'
+chat_model = 'wandb/zai-org/GLM-5.2'
+custom_models = ['wandb/reflection/Beam-1.0-501B-A23B', 'wandb/moonshotai/Kimi-K2.6', 'wandb/zai-org/GLM-5.3', 'wandb/meta-llama/Llama-3.3-70B-Instruct', 'wandb/google/gemma-4-31B-it', 'wandb/Qwen/Qwen3.6-35B-A3B', 'wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017', 'wandb/google/gemma-4-26B-A4B-it', 'wandb/meta-llama/Llama-3.1-8B-Instruct', 'wandb/moonshotai/Kimi-K2.7-Code', 'wandb/deepseek-ai/DeepSeek-V3.1', 'wandb/marimo/openpipe-14b']
+displayed_models = ['wandb/openai/gpt-oss-120b', 'wandb/reflection/Beam-1.0-501B-A23B', 'wandb/zai-org/GLM-5.2', 'wandb/moonshotai/Kimi-K2.6', 'wandb/zai-org/GLM-5.3', 'wandb/meta-llama/Llama-3.3-70B-Instruct', 'wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B', 'wandb/zai-org/GLM-5.3-Flash', 'wandb/google/gemma-4-31B-it', 'wandb/Qwen/Qwen3.6-35B-A3B', 'wandb/ibm-granite/granite-4.2-8b', 'wandb/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B', 'wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017', 'wandb/openai/gpt-oss-20b', 'wandb/Qwen/Qwen3.8-27B', 'wandb/google/gemma-4-26B-A4B-it', 'wandb/deepseek-ai/DeepSeek-V4-Flash-0731', 'wandb/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B', 'wandb/meta-llama/Llama-3.1-8B-Instruct', 'wandb/MiniMaxAI/MiniMax-M3', 'wandb/moonshotai/Kimi-K2.7-Code', 'wandb/deepseek-ai/DeepSeek-V4.1-Flash', 'wandb/deepseek-ai/DeepSeek-V3.1', 'wandb/deepseek-ai/DeepSeek-V4-Pro-0813', 'wandb/marimo/openpipe-14b']
+edit_model = 'wandb/deepseek-ai/DeepSeek-V4.1-Flash'
+
+[ai.open_ai_compatible]
+api_key = 'unused'
+base_url = 'https://ai.marimo.app/molab/v1'
+
+[ai.open_ai_compatible.extra_headers]
+X-Molab-Notebook-Id = 'nb_2RsaEmFXPHf9wLQVdSu95z'
+X-Molab-Sandbox-Id = 'sb-fe1cf1ec694e3844'
+
+[ai.wandb]
+api_key = 'unused'
+base_url = 'https://ai.marimo.app/wandb/v1'
+
+[ai.wandb.extra_headers]
+X-Molab-Notebook-Id = 'nb_2RsaEmFXPHf9wLQVdSu95z'
+X-Molab-Sandbox-Id = 'sb-fe1cf1ec694e3844'
+
+[package_management]
+manager = 'uv'
+
+[runtime]
+auto_instantiate = false

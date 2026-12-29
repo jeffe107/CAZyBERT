@@ -1,0 +1,137 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": "33caf69547b49e31508fe831637a1922"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "d645c4569a1d0d4ccbac3e6eba4291af",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">CAZyBERT is a fine-tuned version of <a href=\"https://github.com/agemagician/ProtTrans\" rel=\"noopener noreferrer\" target=\"_blank\">ProteinBERT</a>, which was obtained after using a subset of the CAZy database to direct the model to recognize 30 families involved in lignocellulose degradation. As the main advantage, CAZyBERT can identify sequences that are missed by HMMER or DIAMOND (the main components of dbCAN3).</span>\n<span class=\"paragraph\">To use this application:</span>\n<ol>\n<li>Upload a FASTA file with the sequences that you want to classify.</li>\n<li>The application will automatically perform the classification.</li>\n<li>Please be patient, it may take some time.</li>\n<li>You will be provided with a plot showing the number of sequences belonging to each CAZy family, as well as with a CSV file with the family prediction per sequence, along with the confidence values.</li>\n</ol>\n<span class=\"paragraph\">Constraints:</span>\n<ol>\n<li>This version is limited to sequences up to 510 amino acids (it filters out automatically).</li>\n<li>Given that this application is hosted under the free tier of marimo, please do not upload more than 1000 sequences per run.</li>\n</ol></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "5fdced3a419bdd122f9e9b678ac8da64",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Please download your CSV file, <strong>once the button appears</strong>.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    }
+  ]
+}
