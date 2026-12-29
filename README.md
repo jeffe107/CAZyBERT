@@ -1,59 +1,52 @@
-# CAZyBERT: Fine-tuning ProteinBERT for enhanced structural homology search of carbohydrate-active enzymes (CAZy)
+# CAZyBERT for Enhanced Structural Homology Search of CAZymes
 
 <p align="center">
     <img src="docs/assets/images/CAZyBERT_abstract.png" alt="CAZyBERT graphical abstract" width="75%">
 </p>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Documentation](https://img.shields.io/badge/Documentation-CAZyBERT%20tutorial-blue)](https://jeffe107.github.io/cazybert-tutorial/)
+[![Open in molab](https://molab.marimo.io/molab-shield.svg)](https://molab.marimo.io/notebooks/nb_2RsaEmFXPHf9wLQVdSu95z)
 
-* Website is hosted at [https://jeffe107.github.io/cazybert-tutorial/](https://jeffe107.github.io/cazybert-tutorial/)
+CAZyBERT is a fine-tuned version of [ProteinBERT](https://github.com/nadavbra/protein_bert) trained to classify protein sequences into 30 carbohydrate-active enzyme (CAZy) families involved in lignocellulose degradation, plus a `non-cazy` class. This repository contains the complete project material: the step-by-step documentation to reproduce the methodology, the datasets and result files used for evaluation and figure generation, the fine-tuned model weights, and the marimo application used to classify new sequences.
 
-* Please refer to [issues](https://github.com/jeffe107/cazybert-tutorial/issues) for improvements, bugs or suggestions about the tutorial material.
+## Quick links
 
-* Any contribution to this tutorial material is highly appreciated :+1:.
+| Resource | Location |
+| --- | --- |
+| Documentation website | [https://jeffe107.github.io/CAZyBERT/](https://jeffe107.github.io/cazybert-tutorial/) |
+| Online classification app | [CAZyBERT on marimo](https://molab.marimo.io/notebooks/nb_2RsaEmFXPHf9wLQVdSu95z/app) |
+| Data and result files | [`data/`](data/) (see [`data/README.md`](data/README.md)) |
+| Fine-tuned model weights | [`lignocellulases_weights_copy.pkl`](lignocellulases_weights_copy.pkl) |
 
-## Author
+## Data
 
-* [Jeferyd Yepes-García](https://jeferydyepes.com/) and Laurent Falquet
+To follow this tutorial entirely, you will need to download the data deposited on Zenodo under the identifier:
 
-## About this website
+Similarly, to reproduce the figures this repository contains the curated set of files at `data/`. These files are required by the `R` code chunks in the documentation.
 
-This website is a step-by-step tutorial to reproduce the methodology developed for fine-tuning ProteinBERT on carbohydrate-active enzyme (CAZy) families (CAZyBERT), evaluating its performance on in-distribution and structural homolog test sets, benchmarking it against alternative approaches, and using CAZyBERT to predict CAZyme families in metagenome-assembled genomes (MAGs).
+## Online classification application
 
-The website layout and organization are adapted from the [SIB Nextflow training website](https://github.com/sib-swiss/nextflow-training).
+The fine-tuned model is available as a public marimo notebook at
+**<https://molab.marimo.io/notebooks/nb_2RsaEmFXPHf9wLQVdSu95z/app>**. No installation is required.
 
-## How to host the website locally?
+1. Upload a FASTA file (`.fasta` or `.fa`) with the sequences to classify.
+2. The application predicts a CAZy family and a confidence score for each sequence.
+3. Results are shown as a summary plot of predicted families and their confidence distributions, and can be
+   downloaded as a CSV file.
 
-Once you have cloned the repo, you can host it on your local browser. The website is generated with [MkDocs](https://www.mkdocs.org/), with the [Material](https://squidfunk.github.io/mkdocs-material/) theme.
+Constraints of the online application:
 
-* Clone the repository:
-	```bash
-	git clone https://github.com/jeffe107/cazybert-tutorial
-	```
+- Sequences longer than 510 amino acids are filtered out automatically.
+- The application is hosted on the free tier of marimo, so please upload no more than 1,000 sequences per run.
 
-* Install MkDocs:
-	```bash
-	pip install mkdocs
-	```
+## Authors
 
-* And Material:
-	```bash
-	pip install mkdocs-material
-	```
+- [Jeferyd Yepes-García](https://jeferydyepes.com/)
+- [Laurent Falquet](https://www.unifr.ch/bio/en/groups/falquet/)
 
-* Make sure you are in the repository directory and type:
-	```bash
-	mkdocs serve
-	```
+## Citation
 
-The website will be hosted on your local browser at [http://localhost:8000/](http://localhost:8000/).
+If you find CAZyBERT or this material useful, please cite:
 
-## How to generate a GitHub page?
-
-The repository includes a GitHub Actions workflow (`.github/workflows/deploy.yml`) that deploys the website to the `gh-pages` branch on every push to `main`. Make sure GitHub Pages is configured to serve from the `gh-pages` branch in the repository settings.
-
-Alternatively, you can deploy manually by running:
-
-```sh
-mkdocs gh-deploy
-```
+> Yepes-García, J.; Falquet, L. *CAZyBERT for Enhanced Structural Homology Search of CAZymes.* bioRxiv 2026.

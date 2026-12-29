@@ -60,6 +60,21 @@ hide:
 
 </div>
 
+## Online application
+
+The fine-tuned CAZyBERT model is available as a public marimo application, accessible to anyone without installation:
+
+<p align="center" markdown>
+[:material-rocket-launch: **Launch the CAZyBERT online application**](https://molab.marimo.io/notebooks/nb_2RsaEmFXPHf9wLQVdSu95z/app){ .md-button .md-button--primary target="_blank" rel="noopener" }
+</p>
+
+To use it, upload a FASTA file (`.fasta` or `.fa`) with the protein sequences to classify. The application predicts a CAZy family and a confidence score for each sequence, displays a summary plot of the predicted families and their
+confidence distributions, and provides a downloadable CSV file with the results.
+
+!!! warning "Application constraints"
+    - Sequences longer than **510 amino acids** are filtered out automatically.
+    - The application is hosted on the free tier of marimo, so please upload **no more than 1,000 sequences per run**.
+
 ## Graphical abstract
 
 <figure markdown align="center">
