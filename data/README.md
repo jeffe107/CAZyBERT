@@ -46,17 +46,6 @@ code assume that `data/` is the working directory.
 | `bins_to_remove.txt` | TXT | 124 lines | Names of MAGs failing the quality thresholds (completeness < 50% or contamination > 10%), one per line. |
 | `combined_family_counts_filtered.csv` | CSV | 26,820 rows × 4 columns | CAZyme family counts per retained MAG (298 bins × 30 families × 3 tools). Columns: `bin`, `family`, `tool` (`HMMER`, `DIAMOND`, `cazybert`), `count`. Used as input for the MAG comparison figure. |
 
-### Figures
-
-| File | Format | Description |
-| --- | --- | --- |
-| `plot_test_results.png` | PNG, 870 × 1026 | Figure 1: CAZyBERT performance on the test set (PR and ROC curves, F1 vs. class frequency, accuracy by sequence length, confidence distributions, UMAP embeddings and classifier comparison). |
-| `plot_foldseek_results.png` | PNG, 1250 × 862 | Figure 2: comparison of CAZy family detections across CAZyBERT, CAZyLingua, CAZyFoldDB, HMMER and DIAMOND for structural homolog sequences. |
-| `CAZy_category_barplot.png` | PNG, 2400 × 1500 | Distribution of the selected CAZy sequences across functional categories/families. |
-| `seq_length.png` | PNG, 1000 × 600 | Sequence length distribution of the curated CAZy dataset. |
-| `methodology.png` | PNG, 2752 × 1536 | Overview of the project methodology. |
-| `CAZyBERT_abstract.png` | PNG, 1920 × 1080 | Graphical abstract of CAZyBERT. |
-
 ## Notes
 
 - Class labels cover 30 CAZy families (`AA1`, `AA2`, `AA3`, `GH1`, `GH2`, `GH3`, `GH5`, `GH6`, `GH8`, `GH9`, `GH10`,
