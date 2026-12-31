@@ -2,38 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://jeffe107.github.io/cazybert-tutorial/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://jeffe107.github.io/cazybert-tutorial/overview/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://jeffe107.github.io/cazybert-tutorial/results/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://jeffe107.github.io/cazybert-tutorial/summary/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://jeffe107.github.io/cazybert-tutorial/tutorial/1_building_dataset/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://jeffe107.github.io/cazybert-tutorial/tutorial/2_finetuning_cazybert/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://jeffe107.github.io/cazybert-tutorial/tutorial/3_structural_homologs/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://jeffe107.github.io/cazybert-tutorial/tutorial/4_testing_benchmarking/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://jeffe107.github.io/cazybert-tutorial/tutorial/5_mag_annotation/</loc>
-         <lastmod>2026-12-30</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
 </urlset>
