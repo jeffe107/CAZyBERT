@@ -1,7 +1,9 @@
 # Data & Scripts
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25825901.svg)](https://doi.org/10.5281/zenodo.25825901)
+
 !!! warning "Download the input data"
-    Before running all the commands going through this protocol, you need to download the data and scripts from Zenodo under identifier [Upcoming](https://zenodo.org/).
+    Before running all the commands going through this protocol, you need to download the data and scripts from Zenodo under identifier [25825901](https://doi.org/10.5281/zenodo.25825901).
 
 ## Software
 

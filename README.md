@@ -7,6 +7,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Documentation](https://img.shields.io/badge/Documentation-CAZyBERT%20tutorial-blue)](https://jeffe107.github.io/CAZyBERT/)
 [![Open in molab](https://molab.marimo.io/molab-shield.svg)](https://molab.marimo.io/notebooks/nb_2RsaEmFXPHf9wLQVdSu95z/app)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25825901.svg)](https://doi.org/10.5281/zenodo.25825901)
 
 CAZyBERT is a fine-tuned version of [ProteinBERT](https://github.com/nadavbra/protein_bert) trained to classify protein sequences into 30 carbohydrate-active enzyme (CAZy) families involved in lignocellulose degradation, plus a `non-cazy` class. This repository contains the complete project material: the step-by-step documentation to reproduce the methodology, the datasets and result files used for evaluation and figure generation, the fine-tuned model weights, and the marimo application used to classify new sequences.
 
@@ -18,12 +19,13 @@ CAZyBERT is a fine-tuned version of [ProteinBERT](https://github.com/nadavbra/pr
 | Online classification app | [CAZyBERT on marimo](https://molab.marimo.io/notebooks/nb_2RsaEmFXPHf9wLQVdSu95z/app) |
 | Data and result files | [`data/`](data/) (see [`data/README.md`](data/README.md)) |
 | Fine-tuned model weights | [`lignocellulases_weights_copy.pkl`](lignocellulases_weights_copy.pkl) |
+| Data & Scripts | [`Zenodo: 25825901`](https://doi.org/10.5281/zenodo.25825901) |
 
 ## Data
 
-To follow this tutorial entirely, you will need to download the data deposited on Zenodo under the identifier:
+To follow this tutorial entirely, you will need to download the data deposited on Zenodo under the identifier: [25825901](https://doi.org/10.5281/zenodo.25825901)
 
-Similarly, to reproduce the figures this repository contains the curated set of files at `data/`. These files are required by the `R` code chunks in the documentation.
+Similarly, to reproduce the figures this repository contains the curated set of files at [`data/`](data/). These files are required by the `R` code chunks in the documentation.
 
 ## Online classification application
 

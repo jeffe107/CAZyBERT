@@ -34,7 +34,9 @@ hide:
 
     ??? warning "Software and data"
 
-        Before starting, check the [overview](overview.md) page for the required data and scripts.
+        Before starting, check the [Data & Scripts](overview.md) page for the required data and scripts.
+        
+        [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25825901.svg)](https://doi.org/10.5281/zenodo.25825901)
 
     ??? terminal "Step by step"
 
@@ -99,6 +101,6 @@ The step-by-step tutorial is organized in five main stages:
 4. [**Testing and benchmarking CAZyBERT**](tutorial/4_testing_benchmarking.md): evaluate CAZyBERT on the test data, extract global embeddings for classical machine learning classifiers, test CAZyLingua, and compare CAZyBERT with CAZyLingua, EcoFoldDB-annotate, CAZyFoldDB-annotate and dbCAN3 on structural homologs.
 5. [**Predicting CAZyme families in MAGs**](tutorial/5_mag_annotation.md): assess MAG quality with CheckM2, annotate genes with Prokka, run dbCAN3 and CAZyBERT, remove low-quality MAGs, merge family counts by tool, and generate the final comparison plot.
 
-### Results
+## Results
 
 **The code to reproduce the figures and perform the analysis is provided in the [results](results.md) section, along with the required input data and files.**

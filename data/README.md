@@ -1,8 +1,6 @@
 # `data/` Directory Metadata
 
-This directory contains the processed datasets, model predictions, evaluation metrics and figures used in the
-CAZyBERT analysis and in the R scripts of [`docs/results.md`](../docs/results.md). All paths referenced in the R
-code assume that `data/` is the working directory.
+This directory contains the processed datasets, model predictions, evaluation metrics and figures used in the CAZyBERT analysis and in the R scripts of [`docs/results.md`](../docs/results.md). All paths referenced in the R code assume that `data/` is the working directory.
 
 ## Files
 
